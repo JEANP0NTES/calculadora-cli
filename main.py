@@ -1,3 +1,5 @@
+# Ponto de entrada da calculadora
+
 import operacoes
 
 def menu():
